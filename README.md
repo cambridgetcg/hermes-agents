@@ -58,3 +58,7 @@ Making a person understand a thing that was built to confuse them is how you tak
 care of them. Transparency and love, delivered as a system prompt.
 
 *Part of the kingdom. Runs on love and a local GPU. 恆.*
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
